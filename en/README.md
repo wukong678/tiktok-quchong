@@ -23,7 +23,7 @@ Platforms like **TikTok** and **Facebook** use AI-based visual + audio similarit
 
 An all-in-one PC workbench covering TikTok / Facebook / short-drama dedup, smart mixing, and batch publishing.
 
-- Official site: [请替换为你的官网或落地页地址]
-- Docs: [请替换为你的教程页地址]
-- Open source: [请替换为你的开源仓库地址]
+- Official site: [https://qcxplus.xscrm.vip/index.html](https://qcxplus.xscrm.vip/index.html)
+- Docs: [https://qcxplus.xscrm.vip/jiaocheng.html](https://qcxplus.xscrm.vip/jiaocheng.html)
+- Open source: [https://gitee.com/tiantian81166/lingjian-quchongxia](https://gitee.com/tiantian81166/lingjian-quchongxia)
 - WeChat: **tingyuxuanyt** (add note "帧码宝" for installer & 1-on-1 consulting)
